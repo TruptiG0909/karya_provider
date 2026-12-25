@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">Karya Provider</string>
+    <string name="tagline">Grow your service business with Karya</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="saving">Saving…</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to manage your services and bookings.</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="log_in">Log in</string>
+    <string name="no_account">New to Karya? Create a provider account</string>
+    <string name="register_title">Become a Karya provider</string>
+    <string name="register_subtitle">Create your account to start receiving bookings.</string>
+    <string name="full_name">Full name</string>
+    <string name="username">Username</string>
+    <string name="mobile">Mobile number</string>
+    <string name="gender">Gender (optional)</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="create_account">Create account</string>
+    <string name="have_account">Already have an account? Log in</string>
+    <string name="password_hint">At least 8 characters</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="profile">Profile</string>
+    <string name="log_out">Log out</string>
+    <string name="stat_active_services">Active services</string>
+    <string name="stat_total_bookings">Total bookings</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_accepted">Accepted</string>
+    <string name="stat_completed">Completed</string>
+    <string name="stat_payments">Payments to confirm</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="manage_bookings">Manage bookings</string>
+    <string name="my_services">My services</string>
+    <string name="add_service">Add service</string>
+    <string name="recent_activity">Recent booking activity</string>
+    <string name="no_recent">No bookings yet. They will appear here when customers book your services.</string>
+    <string name="see_all">See all</string>
+
+    <!-- Services -->
+    <string name="no_services_title">No services yet</string>
+    <string name="no_services_message">Add the services you offer so customers can find and book you.</string>
+    <string name="edit_service">Edit service</string>
+    <string name="service_photo">Service photo</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="change_photo">Change photo</string>
+    <string name="category">Category</string>
+    <string name="display_name">Your name as customers see it</string>
+    <string name="price">Price</string>
+    <string name="location">Service area / location</string>
+    <string name="experience">Experience (optional)</string>
+    <string name="experience_hint">e.g. 6 years</string>
+    <string name="hours">Working hours (optional)</string>
+    <string name="hours_hint">e.g. 8 AM – 8 PM</string>
+    <string name="languages">Languages (optional)</string>
+    <string name="languages_hint">e.g. Marathi, Hindi</string>
+    <string name="about">Description (optional)</string>
+    <string name="about_hint">What you do best</string>
+    <string name="visible_to_customers">Visible to customers</string>
+    <string name="visible_hint">Turn off to pause new bookings without deleting the service.</string>
+    <string name="save_service">Save service</string>
+    <string name="save_changes">Save changes</string>
+    <string name="delete">Delete</string>
+
+    <!-- Bookings -->
+    <string name="bookings">Bookings</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_closed">Declined / Cancelled</string>
+    <string name="no_bookings_title">No bookings here</string>
+    <string name="no_bookings_message">Bookings for your services will show up here.</string>
+    <string name="booking_details">Booking details</string>
+    <string name="customer">Customer</string>
+    <string name="service_details">Service</string>
+    <string name="payment">Payment</string>
+    <string name="call">Call</string>
+    <string name="open_map">Map</string>
+    <string name="problem_photo">Photo from the customer</string>
+
+    <!-- Profile -->
+    <string name="upi_id">UPI ID (for payments)</string>
+    <string name="upi_hint">name@bank</string>
+    <string name="save_profile">Save profile</string>
+    <!-- Password reset and email confirmation -->
+    <string name="forgot_password">Forgot password?</string>
+    <string name="reset_password">Reset password</string>
+    <string name="forgot_title">Reset your password</string>
+    <string name="forgot_subtitle">Enter the email you registered with. We\'ll email you a code to set a new password.</string>
+    <string name="forgot_code_sent">If an account exists for %1$s, we\'ve emailed it a code. Enter the code and choose a new password.</string>
+    <string name="send_reset_code">Email me a code</string>
+    <string name="reset_code">Code from the email</string>
+    <string name="new_password">New password</string>
+    <string name="set_new_password">Set new password and log in</string>
+    <string name="resend_code">Didn\'t get it? Send a new code</string>
+    <string name="change_email">Use a different email</string>
+    <string name="resend_confirmation">Resend confirmation email</string>
+    <string name="resend_email">Resend email</string>
+
+    <!-- Account deletion -->
+    <string name="delete_account">Delete account</string>
+    <string name="delete_account_caption">Permanently delete your account, services, photos and booking history.</string>
+    <string name="delete_account_title">Delete your account?</string>
+    <string name="delete_account_message">This permanently deletes your Karya Provider account and cannot be undone:\n\n• your profile and login\n• all your services, their photos and reviews\n• your booking history and messages with customers\n\nYou can\'t delete your account while you have open bookings. Finish or cancel them first.\n\nType DELETE to confirm.</string>
+    <string name="delete_account_confirm_word">DELETE</string>
+    <string name="delete_account_hint">Type DELETE</string>
+    <string name="delete_forever">Delete forever</string>
+    <string name="cancel">Cancel</string>
+    <string name="account_deleted">Your account and its data were deleted.</string>
+</resources>

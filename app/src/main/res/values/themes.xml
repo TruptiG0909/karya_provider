@@ -1,0 +1,138 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Karya_provider" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/deep_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/soft_green</item>
+        <item name="colorOnPrimaryContainer">@color/deep_green</item>
+        <item name="colorSecondary">@color/orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/soft_green</item>
+        <item name="colorOnSecondaryContainer">@color/deep_green</item>
+        <item name="colorTertiary">@color/orange</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorSurfaceContainer">@color/card_white</item>
+        <item name="colorSurfaceContainerLow">@color/card_white</item>
+        <item name="colorSurfaceContainerHigh">@color/card_white</item>
+        <item name="colorSurfaceContainerHighest">@color/soft_grey</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/grey</item>
+        <item name="colorOutline">@color/light_grey</item>
+        <item name="colorOutlineVariant">@color/divider</item>
+        <item name="colorError">@color/red</item>
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="materialCardViewStyle">@style/Widget.Karya.Card</item>
+        <item name="textInputStyle">@style/Widget.Karya.TextInput</item>
+        <item name="materialButtonStyle">@style/Widget.Karya.Button</item>
+        <item name="toolbarStyle">@style/Widget.Karya.Toolbar</item>
+    </style>
+
+    <style name="Theme.Karya_provider" parent="Base.Theme.Karya_provider" />
+
+    <!-- Components -->
+    <style name="Widget.Karya.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/card_white</item>
+        <item name="titleTextColor">@color/deep_green</item>
+        <item name="titleTextAppearance">@style/TextAppearance.Karya.ToolbarTitle</item>
+    </style>
+
+    <style name="Widget.Karya.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardBackgroundColor">@color/card_white</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Karya.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxBackgroundColor">@color/card_white</item>
+        <item name="boxStrokeColor">@color/deep_green</item>
+    </style>
+
+    <style name="Widget.Karya.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxBackgroundColor">@color/card_white</item>
+        <item name="boxStrokeColor">@color/deep_green</item>
+    </style>
+
+    <style name="Widget.Karya.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.Karya.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="strokeColor">@color/deep_green</item>
+    </style>
+
+    <!-- One option in a MaterialButtonToggleGroup (e.g. gender): clearly filled when chosen, plain when not. -->
+    <style name="Widget.Karya.Button.Toggle" parent="Widget.Karya.Button.Outlined">
+        <item name="backgroundTint">@color/toggle_button_bg</item>
+        <item name="android:textColor">@color/toggle_button_text</item>
+        <item name="iconTint">@color/toggle_button_text</item>
+    </style>
+
+    <style name="Widget.Karya.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/red</item>
+        <item name="strokeColor">@color/red</item>
+    </style>
+
+    <style name="Widget.Karya.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Text -->
+    <style name="TextAppearance.Karya.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/deep_green</item>
+    </style>
+
+    <style name="Text.Karya.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/deep_green</item>
+    </style>
+
+    <style name="Text.Karya.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+
+    <style name="Text.Karya.Section" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/grey</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <style name="Text.Karya.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/ink</item>
+    </style>
+
+    <style name="Text.Karya.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/grey</item>
+    </style>
+
+    <style name="Text.Karya.Pill" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

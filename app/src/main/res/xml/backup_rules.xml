@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup rules for Android 11 and lower. The encrypted login is never backed up:
+     its Keystore key can't leave the device, so a restored copy would be useless. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="karya_provider_session.xml" />
+</full-backup-content>

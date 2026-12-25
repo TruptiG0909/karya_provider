@@ -1,0 +1,24 @@
+# R8 rules for Karya Provider. AGP combines every file in src/main/keepRules and passes them to R8.
+# https://d.android.com/r/tools/r8/keep-rules
+#
+# What needs no rules here:
+#  - JSON is read and written by hand with org.json (part of Android), so models aren't touched by reflection.
+#  - OkHttp, Okio and Glide ship their own consumer rules inside their AARs/JARs.
+#  - Activities, views in layouts and anything named in the manifest are kept by AGP automatically.
+
+# Readable stack traces in Play Console / crash reports. The AAB carries mapping.txt, which Play uses to
+# de-obfuscate class and method names; these attributes keep the line numbers.
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+
+# ProviderService is passed between screens as a Serializable intent extra and may be restored after the
+# process is killed, so keep Java serialization working for app models.
+-keepclassmembers class com.truptighugase.karyaprovider.model.** implements java.io.Serializable {
+    static final long serialVersionUID;
+    private static final java.io.ObjectStreamField[] serialPersistentFields;
+    !static !transient <fields>;
+    private void writeObject(java.io.ObjectOutputStream);
+    private void readObject(java.io.ObjectInputStream);
+    java.lang.Object writeReplace();
+    java.lang.Object readResolve();
+}
